@@ -4,6 +4,12 @@ from django.views.decorators.csrf import csrf_exempt
 from django.utils import timezone
 from .models import AppInstall
 
+from django.views.generic import TemplateView
+
+class PrivacyPolicyView(TemplateView):
+    template_name = "privancy.html"
+
+
 @csrf_exempt
 def record_device_activity(request):
     if request.method == "POST":
