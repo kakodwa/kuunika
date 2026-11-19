@@ -1,7 +1,46 @@
 from django.contrib import admin
-from .models import AppInstall
+from django.utils.html import format_html
+from .models import AppInstall, HymnRecording, RecordingLike, SingerProfile
 
 @admin.register(AppInstall)
 class AppInstallAdmin(admin.ModelAdmin):
     list_display = ('device_id', 'installed_at', 'last_active', 'open_count', 'app_version')
     search_fields = ('device_id',)
+
+@admin.register(HymnRecording)
+class HymnRecordingAdmin(admin.ModelAdmin):
+    list_display = (
+        "hymn_number",
+        "singer_name",
+        "status",
+        "likes_count",
+        "duration_seconds",
+        "audio_player",
+        "created_at",
+    )
+    list_filter = ("status", "hymn_number", "created_at")
+    search_fields = ("singer_name", "hymn_number", "user__username")
+    actions = ["approve_recordings", "reject_recordings"]
+
+    @admin.display(description="Listen")
+    def audio_player(self, obj):
+        if obj.audio_url:
+            return format_html(
+                '<audio controls preload="none" style="height: 32px;">'
+                '<source src="{}" type="audio/mp4">'
+                "</audio>",
+                obj.audio_url,
+            )
+        return "No audio"
+
+    @admin.action(description="Approve selected recordings")
+    def approve_recordings(self, request, queryset):
+        queryset.update(status=HymnRecording.Status.APPROVED)
+
+    @admin.action(description="Reject selected recordings")
+    def reject_recordings(self, request, queryset):
+        queryset.update(status=HymnRecording.Status.REJECTED)
+
+
+admin.site.register(SingerProfile)
+admin.site.register(RecordingLike)
