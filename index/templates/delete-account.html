@@ -1,168 +1,67 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Account Deletion Request - Nyimbo za Kuunika</title>
-    <style>
-        :root {
-            --primary-gold: #d4a017;
-            --primary-gold-hover: #b8880e;
-            --accent-blue: #0b3d91;
-            --light-blue-bg: #f0f4ff;
-            --text-color: #2c3e50;
-            --bg-color: #f4f6f8;
-            --container-bg: #ffffff;
-        }
-        body {
-            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-            line-height: 1.6;
-            color: var(--text-color);
-            background-color: var(--bg-color);
-            margin: 0;
-            padding: 20px;
-        }
-        .container {
-            max-width: 900px;
-            margin: 0 auto;
-            background: var(--container-bg);
-            padding: 40px;
-            border-radius: 16px;
-            box-shadow: 0 4px 15px rgba(0,0,0,0.06);
-            border-top: 6px solid var(--accent-blue);
-        }
-        .logo-header {
-            text-align: center;
-            margin-bottom: 30px;
-            padding-bottom: 20px;
-            border-bottom: 2px solid #f0f0f0;
-        }
-        .logo-header h2-brand {
-            display: block;
-            font-size: 1.4rem;
-            font-weight: 800;
-            color: var(--accent-blue);
-            letter-spacing: 0.5px;
-        }
-        .logo-header span {
-            font-size: 0.9rem;
-            color: var(--primary-gold);
-            font-weight: 600;
-        }
-        h1 {
-            color: var(--accent-blue);
-            font-size: 2rem;
-            margin-top: 0;
-            margin-bottom: 8px;
-        }
-        h2 {
-            color: var(--accent-blue);
-            margin-top: 28px;
-            font-size: 1.35rem;
-            display: flex;
-            align-items: center;
-        }
-        h2::before {
-            content: '';
-            display: inline-block;
-            width: 8px;
-            height: 18px;
-            background-color: var(--primary-gold);
-            margin-right: 10px;
-            border-radius: 4px;
-        }
-        p, li {
-            font-size: 0.98rem;
-            color: #4a5568;
-        }
-        ul {
-            padding-left: 20px;
-        }
-        .highlight-card {
-            background-color: #fffdf7;
-            border: 1px solid #f5e6b8;
-            border-left: 5px solid var(--primary-gold);
-            padding: 16px;
-            border-radius: 8px;
-            margin: 20px 0;
-        }
-        .email-btn {
-            display: inline-block;
-            margin-top: 10px;
-            padding: 10px 18px;
-            background-color: var(--accent-blue);
-            color: #ffffff !important;
-            text-decoration: none;
-            border-radius: 6px;
-            font-weight: 600;
-            font-size: 0.95rem;
-            transition: background-color 0.2s ease;
-        }
-        .email-btn:hover {
-            background-color: #082d6e;
-        }
-        .footer {
-            margin-top: 40px;
-            padding-top: 20px;
-            border-top: 1px solid #e2e8f0;
-            text-align: center;
-            font-size: 0.85rem;
-            color: #718096;
-        }
-        .footer a {
-            color: var(--accent-blue);
-            text-decoration: none;
-            font-weight: 600;
-        }
-    </style>
-</head>
-<body>
-    <div class="container">
-        <div class="logo-header">
-            <span class="h2-brand">NYIMBO ZA KUUNIKA</span>
-            <span>Zambezi Evangelical Church (Mitsidi Synod)</span>
-        </div>
+{% extends "base.html" %}
 
-        <h1>Nyimbo za Kuunika – Account Deletion Request</h1>
-        <p>Nyimbo za Kuunika respects your privacy and gives users the right to delete their singer accounts and associated personal information at any time.</p>
+{% block title %}Account Deletion Request — Nyimbo za Kuunika{% endblock %}
 
-        <h2>Option 1: Delete Immediately Inside the App</h2>
-        <p>If you still have the <strong>Nyimbo za Kuunika</strong> app installed, open the side navigation drawer, tap <strong>Delete Account</strong> under your signed-in profile, and confirm to permanently delete your account immediately.</p>
+{% block extra_css %}
+  .page-wrap { background: #f4f6f8; padding: 2.5rem 1.25rem; }
+  .doc-container {
+    max-width: 900px;
+    margin: 0 auto;
+    background: #ffffff;
+    padding: 40px;
+    border-radius: 16px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.06);
+    border-top: 6px solid #0b3d91;
+  }
+  .doc-container h1 { color: #0b3d91; font-size: 1.9rem; margin-top: 0; margin-bottom: 8px; }
+  .doc-container h2 { color: #0b3d91; margin-top: 28px; font-size: 1.3rem; display: flex; align-items: center; }
+  .doc-container h2::before {
+    content: ''; display: inline-block; width: 8px; height: 18px;
+    background-color: #d4a017; margin-right: 10px; border-radius: 4px;
+  }
+  .doc-container p, .doc-container li { font-size: 0.98rem; color: #4a5568; }
+  .highlight-card {
+    background-color: #fffdf7; border: 1px solid #f5e6b8;
+    border-left: 5px solid #d4a017; padding: 16px; border-radius: 8px; margin: 20px 0;
+  }
+  .email-btn {
+    display: inline-block; margin-top: 10px; padding: 10px 18px;
+    background-color: #0b3d91; color: #ffffff !important;
+    text-decoration: none; border-radius: 6px; font-weight: 600; font-size: 0.95rem;
+  }
+{% endblock %}
 
-        <h2>Option 2: Request Account Deletion via Email</h2>
-        <div class="highlight-card">
-            <p>If you no longer have access to the app and wish to delete your Nyimbo za Kuunika account, please send an email to:</p>
-            <p><strong>Email:</strong> <a href="mailto:ikpixels.py@gmail.com?subject=Account%20Deletion%20Request%20-%20Nyimbo%20za%20Kuunika" style="color: var(--accent-blue); text-decoration: none; font-weight: bold;">ikpixels.py@gmail.com</a></p>
-            <p><strong>Subject Line:</strong> <code>Account Deletion Request - Nyimbo za Kuunika</code></p>
-            <p><strong>Required Verification:</strong> Include the <strong>username</strong> and <strong>display name</strong> associated with your Nyimbo za Kuunika singer account so we can verify ownership and process your request safely.</p>
-            <a href="mailto:ikpixels.py@gmail.com?subject=Account%20Deletion%20Request%20-%20Nyimbo%20za%20Kuunika" class="email-btn">Compose Deletion Request Email</a>
-        </div>
+{% block content %}
+<div class="page-wrap">
+  <div class="doc-container">
+    <h1>Nyimbo za Kuunika – Account Deletion Request</h1>
+    <p>Nyimbo za Kuunika respects your privacy and gives users the right to delete their singer accounts and associated personal information at any time.</p>
 
-        <h2>Information That Will Be Deleted</h2>
-        <p>Once your request is verified and processed, we will permanently delete all personal account data, including:</p>
-        <ul>
-            <li>Your singer account credentials (username and password).</li>
-            <li>Your singer profile (display name and congregation).</li>
-            <li>All hymn voice recordings uploaded by your account.</li>
-            <li>All likes and community interactions tied to your account.</li>
-        </ul>
+    <h2>Option 1: Delete Immediately Inside the App</h2>
+    <p>If you still have the <strong>Nyimbo za Kuunika</strong> app installed, open the side navigation drawer, tap <strong>Delete Account</strong> under your signed-in profile, and confirm to permanently delete your account immediately.</p>
 
-        <h2>Information That Is Not Affected</h2>
-        <p>Offline hymnbook data, local font preferences, and saved favorite hymns stored locally on your device are not linked to your online account and remain on your device unless you uninstall the app.</p>
-
-        <h2>Deletion Processing Period</h2>
-        <p>In-app deletions occur <strong>immediately</strong>. Email deletion requests will be verified and permanently processed within <strong>7 to 30 days</strong>.</p>
-
-        <h2>Contact & Assistance</h2>
-        <p>For any questions or additional support, reach out to us at:</p>
-        <ul>
-            <li><strong>Email:</strong> <a href="mailto:ikpixels.py@gmail.com" style="color: var(--accent-blue); text-decoration: none;">ikpixels.py@gmail.com</a></li>
-            <li><strong>Website:</strong> <a href="https://kuunika.malatrade.com" target="_blank" rel="noopener noreferrer" style="color: var(--accent-blue); text-decoration: none;">https://kuunika.malatrade.com</a></li>
-        </ul>
-
-        <div class="footer">
-            &copy; 2026 Zambezi Evangelical Church (Mitsidi Synod) &bull; Developed by IKpixels Invt.
-        </div>
+    <h2>Option 2: Request Account Deletion via Email</h2>
+    <div class="highlight-card">
+      <p>If you no longer have access to the app and wish to delete your Nyimbo za Kuunika account, please send an email to:</p>
+      <p><strong>Email:</strong> <a href="mailto:ikpixels.py@gmail.com?subject=Account%20Deletion%20Request%20-%20Nyimbo%20za%20Kuunika" style="color: #0b3d91; font-weight: bold;">ikpixels.py@gmail.com</a></p>
+      <p><strong>Subject Line:</strong> <code>Account Deletion Request - Nyimbo za Kuunika</code></p>
+      <p><strong>Required Verification:</strong> Include the <strong>username</strong> and <strong>display name</strong> associated with your Nyimbo za Kuunika singer account so we can verify ownership and process your request safely.</p>
+      <a href="mailto:ikpixels.py@gmail.com?subject=Account%20Deletion%20Request%20-%20Nyimbo%20za%20Kuunika" class="email-btn">Compose Deletion Request Email</a>
     </div>
-</body>
-</html>
+
+    <h2>Information That Will Be Deleted</h2>
+    <ul>
+      <li>Your singer account credentials (username and password).</li>
+      <li>Your singer profile (display name and congregation).</li>
+      <li>All hymn voice recordings uploaded by your account.</li>
+      <li>All likes and community interactions tied to your account.</li>
+    </ul>
+
+    <h2>Information That Is Not Affected</h2>
+    <p>Offline hymnbook data, local font preferences, and saved favorite hymns stored locally on your device are not linked to your online account and remain on your device unless you uninstall the app.</p>
+
+    <h2>Deletion Processing Period</h2>
+    <p>In-app deletions occur <strong>immediately</strong>. Email deletion requests will be verified and permanently processed within <strong>7 to 30 days</strong>.</p>
+  </div>
+</div>
+{% endblock %}

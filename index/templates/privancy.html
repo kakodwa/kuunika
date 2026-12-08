@@ -1,225 +1,93 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Privacy Policy for Nyimbo za Kuunika mobile application.">
-    <title>Privacy Policy | Nyimbo za Kuunika</title>
+{% extends "base.html" %}
 
-    <style>
-        :root {
-            --blue: #24569A;
-            --dark-blue: #163B6B;
-            --gold: #E6B93F;
-            --background: #F4F7FB;
-            --text: #333;
-        }
+{% block title %}Privacy Policy — Nyimbo za Kuunika{% endblock %}
 
-        * {
-            box-sizing: border-box;
-        }
+{% block extra_css %}
+  .page-wrap { background: #F4F7FB; padding: 2.5rem 1.25rem; }
+  .policy-container {
+    max-width: 850px;
+    margin: 0 auto;
+    padding: 35px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.06);
+    border-top: 6px solid #24569A;
+  }
+  .policy-container h1 { color: #163B6B; margin-top: 0; font-size: 28px; }
+  .policy-container h2 { color: #24569A; font-size: 19px; margin-top: 28px; }
+  .policy-container p, .policy-container li { font-size: 15px; color: #333; line-height: 1.7; }
+  .notice { background: #FFF9E9; border-left: 4px solid #E6B93F; padding: 15px; border-radius: 5px; margin: 20px 0; }
+{% endblock %}
 
-        body {
-            margin: 0;
-            font-family: Arial, sans-serif;
-            background: var(--background);
-            color: var(--text);
-            line-height: 1.7;
-        }
-
-        header {
-            background: linear-gradient(135deg, var(--blue), var(--dark-blue));
-            color: white;
-            text-align: center;
-            padding: 45px 20px;
-        }
-
-        header h1 {
-            margin: 0;
-            font-size: 30px;
-        }
-
-        header p {
-            color: var(--gold);
-            margin-bottom: 0;
-        }
-
-        .container {
-            max-width: 850px;
-            margin: 30px auto;
-            padding: 35px;
-            background: white;
-            border-radius: 12px;
-            box-shadow: 0 4px 20px rgba(0,0,0,0.06);
-        }
-
-        h2 {
-            color: var(--blue);
-            font-size: 19px;
-            margin-top: 28px;
-        }
-
-        p, li {
-            font-size: 15px;
-        }
-
-        .notice {
-            background: #FFF9E9;
-            border-left: 4px solid var(--gold);
-            padding: 15px;
-            border-radius: 5px;
-            margin: 20px 0;
-        }
-
-        a {
-            color: var(--blue);
-            text-decoration: none;
-        }
-
-        footer {
-            text-align: center;
-            padding: 25px;
-            background: var(--dark-blue);
-            color: white;
-            font-size: 13px;
-        }
-
-        @media(max-width: 600px) {
-            .container {
-                margin: 15px;
-                padding: 22px;
-            }
-
-            header h1 {
-                font-size: 24px;
-            }
-        }
-    </style>
-</head>
-
-<body>
-
-<header>
-    <h1>Privacy Policy</h1>
-    <p>NYIMBO ZA KUUNIKA</p>
-    <small>Your privacy matters to us.</small>
-</header>
-
-<main class="container">
-
+{% block content %}
+<div class="page-wrap">
+  <div class="policy-container">
+    <h1>Privacy Policy — Nyimbo za Kuunika</h1>
     <p><strong>Effective Date:</strong> 6 December 2026</p>
 
     <p>
-        Welcome to Nyimbo za Kuunika. This Privacy Policy explains
-        how the application handles information when you use it.
-        The application is owned and published by
-        Zambezi Evangelical Church (Mitsidi Synod) and developed
-        by Isaac Kakodwa of IKpixels Invt.
+      Welcome to Nyimbo za Kuunika. This Privacy Policy explains how the application handles information when you use it.
+      The application is owned and published by Zambezi Evangelical Church (Mitsidi Synod) and developed by Isaac Kakodwa of IKpixels Invt.
     </p>
 
     <div class="notice">
-        <strong>Our Privacy Commitment</strong>
-        <p>
-            Reading hymns, saving favourites, and adjusting display settings
-            work 100% offline without creating an account. Personal data is
-            only collected if you voluntarily register an account to participate
-            in Choir &amp; Community hymn recordings.
-        </p>
+      <strong>Our Privacy Commitment</strong>
+      <p style="margin-bottom: 0;">
+        Reading hymns, saving favourites, and adjusting display settings work 100% offline without creating an account.
+        Personal data is only collected if you voluntarily register an account to participate in Choir &amp; Community hymn recordings.
+      </p>
     </div>
 
     <h2>1. Offline Hymnbook &amp; Local Storage</h2>
-    <p>
-        You do not need an account or internet connection to read hymns.
-        Your favourite hymns, font size preferences, and theme settings
-        (Light/Dark mode) are stored locally on your device and are not
-        transmitted to external servers.
-    </p>
+    <p>You do not need an account or internet connection to read hymns. Your favourite hymns, font size preferences, and theme settings (Light/Dark mode) are stored locally on your device and are not transmitted to external servers.</p>
 
     <h2>2. Optional Singer Accounts &amp; Community Recordings</h2>
-    <p>
-        If you choose to create an account to record or listen to community
-        hymn performances, we collect and store only the information required
-        to provide that service:
-    </p>
     <ul>
-        <li><strong>Account Details:</strong> Your chosen username, display name, optional congregation name, and encrypted password.</li>
-        <li><strong>Audio Recordings:</strong> Voice recordings of hymns you explicitly record and submit, along with hymn number, recording duration, and community likes.</li>
-        <li><strong>Moderation:</strong> Submitted recordings are reviewed by moderators before becoming publicly visible to active community members.</li>
+      <li><strong>Account Details:</strong> Your chosen username, display name, optional congregation name, and encrypted password.</li>
+      <li><strong>Audio Recordings:</strong> Voice recordings of hymns you explicitly record and submit, along with hymn number, recording duration, and community likes.</li>
+      <li><strong>Moderation:</strong> Submitted recordings are reviewed by moderators before becoming publicly visible to active community members.</li>
     </ul>
 
     <h2>3. Microphone Permission</h2>
-    <p>
-        Nyimbo za Kuunika requests access to your device's microphone
-        (<code>RECORD_AUDIO</code>) <strong>only</strong> when you explicitly tap
-        the <strong>Record</strong> button on a hymn screen. The app never
-        records audio in the background.
-    </p>
+    <p>Nyimbo za Kuunika requests access to your device's microphone (<code>RECORD_AUDIO</code>) <strong>only</strong> when you explicitly tap the <strong>Record</strong> button on a hymn screen. The app never records audio in the background.</p>
 
     <h2>4. Membership Status &amp; Web Subscriptions</h2>
-    <p>
-        Membership validity dates for the Choir &amp; Community Pass are stored
-        on your account profile to enable recording and audio playback features.
-        If you subscribe through our external web portal, payment processing is
-        handled securely by PayChangu; the Android app does not collect or store
-        your mobile money PIN, bank details, or payment card numbers.
-    </p>
+    <p>Membership validity dates for the Choir &amp; Community Pass are stored on your account profile to enable recording and audio playback features. Subscriptions are processed exclusively online through our website via PayChangu; the Android app does not collect or store your mobile money PIN, bank details, or payment card numbers.</p>
 
     <h2>5. Third-Party Services</h2>
-    <p>
-        To deliver community audio and announcements reliably, the app interacts
-        with the following infrastructure providers strictly for app functionality:
-    </p>
     <ul>
-        <li><strong>Backend API Hosting:</strong> Stores singer profiles, recording metadata, likes, and church announcements.</li>
-        <li><strong>Cloudinary:</strong> Hosts approved hymn audio files for streaming playback.</li>
+      <li><strong>Backend API Hosting:</strong> Stores singer profiles, recording metadata, likes, and church announcements.</li>
+      <li><strong>Cloudinary:</strong> Hosts approved hymn audio files for streaming playback.</li>
     </ul>
-    <p>
-        We do not sell, rent, trade, or share your personal information with
-        advertisers or data brokers.
-    </p>
+    <p>We do not sell, rent, trade, or share your personal information with advertisers or data brokers.</p>
 
     <h2>6. Location Information</h2>
-    <p>
-        The application does not collect, access, or track your geographical
-        location.
-    </p>
+    <p>The application does not collect, access, or track your geographical location.</p>
 
     <h2>7. Data Security &amp; Retention</h2>
-    <p>
-        Account credentials and audio submissions are transmitted over
-        encrypted HTTPS connections. Locally stored preferences remain on your
-        device and are protected by your device's security settings.
-    </p>
+    <p>Account credentials and audio submissions are transmitted over encrypted HTTPS connections. Locally stored preferences remain on your device and are protected by your device's security settings.</p>
 
     <h2>8. Children's Privacy</h2>
-    <p>
-        Nyimbo za Kuunika is a Christian hymns application intended for general
-        congregational use. We do not knowingly collect personal information
-        from children under 13 without parental or guardian consent.
-    </p>
+    <p>Nyimbo za Kuunika is a Christian hymns application intended for general congregational use. We do not knowingly collect personal information from children under 13 without parental or guardian consent.</p>
 
     <h2>9. Account Deletion &amp; Your Privacy Choices</h2>
-    <p>
-        You are in full control of your data:
-    </p>
     <ul>
-        <li><strong>Delete Your Account In-App:</strong> Signed-in users can permanently delete their account, profile details, likes, and uploaded recordings at any time by opening the app menu and tapping <strong>Delete Account</strong>.</li>
-        <li><strong>Web Deletion Request:</strong> You may also request permanent account and data deletion via our web portal or by emailing <a href="mailto:ikpixels.py@gmail.com">ikpixels.py@gmail.com</a>.</li>
-        <li><strong>Local Data:</strong> You can clear offline preferences and favourite hymns at any time by clearing the app's storage in your device settings or uninstalling the app.</li>
+      <li><strong>Delete Your Account In-App:</strong> Signed-in users can permanently delete their account, profile details, likes, and uploaded recordings at any time by opening the app menu and tapping <strong>Delete Account</strong>.</li>
+      <li><strong>Web Deletion Request:</strong> Visit our <a href="{% url 'delete_account' %}">Account Deletion page</a> or email <a href="mailto:ikpixels.py@gmail.com">ikpixels.py@gmail.com</a>.</li>
+      <li><strong>Local Data:</strong> Clear offline preferences and favourite hymns at any time by clearing the app's storage in your device settings or uninstalling the app.</li>
     </ul>
 
     <h2>10. Changes to This Privacy Policy</h2>
-    <p>
-        We may update this Privacy Policy from time to time to reflect new
-        features or regulatory requirements. Any updates will be published on
-        this page with a revised effective date.
-    </p>
+    <p>We may update this Privacy Policy from time to time to reflect new features or regulatory requirements. Any updates will be published on this page with a revised effective date.</p>
 
     <h2>11. Contact Information</h2>
     <p>
-        If you have questions, data deletion requests, or concerns regarding
-        this Privacy Policy, please contact the developer:
+      <strong>Application:</strong> Nyimbo za Kuunika<br>
+      <strong>Publisher:</strong> Zambezi Evangelical Church (Mitsidi Synod)<br>
+      <strong>Developer:</strong> IKpixels Invt.<br>
+      <strong>Email:</strong> <a href="mailto:ikpixels.py@gmail.com">ikpixels.py@gmail.com</a><br>
+      <strong>Website:</strong> <a href="https://kuunika.malatrade.com/">https://kuunika.malatrade.com/</a>
     </p>
-
-    <p>
-        <strong>Application:</strong> Nyimbo za Ku
+  </div>
+</div>
+{% endblock %}

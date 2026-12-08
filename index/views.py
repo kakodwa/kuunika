@@ -1,6 +1,7 @@
 import json
 import uuid
 from decimal import Decimal
+from django.shortcuts import render
 from django.conf import settings
 from django.contrib.auth import authenticate
 from django.contrib.auth.models import User
@@ -21,14 +22,23 @@ from .models import (
     RecordingLike,
     SingerProfile,
     SubscriptionPayment,
-    PromoBanner,
+    PromoBanner,HymnRecording 
 )
 from .paychangu_service import PayChanguService
-
-
-
 from django.contrib.auth import authenticate, login
-from django.shortcuts import render
+
+
+
+
+def home(request):
+    approved_recordings_count = HymnRecording.objects.filter(
+        status__iexact="approved"
+    ).count()
+    context = {
+        "total_hymns": 122,
+        "approved_recordings_count": approved_recordings_count,
+    }
+    return render(request, "home.html", context)
 
 def web_subscribe_view(request):
     error = None

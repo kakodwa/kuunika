@@ -1,0 +1,262 @@
+{% extends "base.html" %}
+{% load static %}
+
+{% block title %}Nyimbo za Kuunika — Zambezi Evangelical Church (Mitsidi Synod){% endblock %}
+
+{% block extra_css %}
+  .hero {
+    background: linear-gradient(135deg, var(--zec-dark) 0%, var(--zec-blue) 100%);
+    color: #fff;
+    padding: 4rem 1.25rem;
+  }
+
+  .hero-grid {
+    max-width: 1120px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr;
+    gap: 2.5rem;
+    align-items: center;
+  }
+
+  @media (max-width: 820px) {
+    .hero-grid { grid-template-columns: 1fr; text-align: center; }
+    .hero-actions { justify-content: center; }
+  }
+
+  .motto-pill {
+    display: inline-block;
+    background: rgba(16, 185, 129, 0.18);
+    color: #6ee7b7;
+    border: 1px solid rgba(110, 231, 183, 0.35);
+    padding: 0.3rem 0.85rem;
+    border-radius: 999px;
+    font-size: 0.85rem;
+    font-style: italic;
+    margin-bottom: 1rem;
+  }
+
+  .hero h1 { font-size: 2.35rem; line-height: 1.2; margin: 0 0 1rem; }
+  .hero p { color: #cbd5e1; font-size: 1.05rem; margin: 0 0 1.65rem; }
+  .hero-actions { display: flex; gap: 0.85rem; flex-wrap: wrap; }
+
+  .phone-frame {
+    width: 265px;
+    margin: 0 auto;
+    border-radius: 28px;
+    padding: 8px;
+    background: rgba(255, 255, 255, 0.12);
+    border: 2px solid rgba(212, 160, 23, 0.65);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.35);
+    overflow: hidden;
+  }
+
+  .phone-frame img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 22px;
+  }
+
+  section { padding: 4rem 1.25rem; }
+  section.alt-bg {
+    background: var(--bg-light);
+    border-top: 1px solid var(--border-color);
+    border-bottom: 1px solid var(--border-color);
+  }
+
+  .container { max-width: 1120px; margin: 0 auto; }
+  .section-header { text-align: center; max-width: 720px; margin: 0 auto 2.5rem; }
+  .section-header h2 { color: var(--zec-blue); font-size: 1.85rem; margin: 0 0 0.5rem; }
+  .section-header p { color: var(--text-muted); margin: 0; }
+
+  .grid-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.5rem; }
+  .grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(310px, 1fr)); gap: 1.75rem; }
+
+  .card {
+    background: #fff;
+    border: 1px solid var(--border-color);
+    border-radius: 14px;
+    padding: 1.75rem;
+    box-shadow: 0 4px 12px rgba(15, 23, 42, 0.04);
+  }
+
+  .step-badge {
+    display: inline-block;
+    background: var(--zec-blue);
+    color: #fff;
+    font-size: 0.78rem;
+    font-weight: 700;
+    padding: 0.25rem 0.7rem;
+    border-radius: 999px;
+    margin-bottom: 0.85rem;
+  }
+
+  .pricing-card {
+    background: #fff;
+    border: 2px solid var(--border-color);
+    border-radius: 16px;
+    padding: 2rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+  }
+
+  .pricing-card.featured {
+    border-color: var(--zec-gold);
+    box-shadow: 0 12px 28px rgba(13, 59, 102, 0.1);
+    position: relative;
+  }
+
+  .popular-tag {
+    position: absolute;
+    top: -13px;
+    right: 20px;
+    background: var(--zec-gold);
+    color: var(--zec-dark);
+    font-weight: 800;
+    font-size: 0.75rem;
+    padding: 0.25rem 0.75rem;
+    border-radius: 999px;
+  }
+
+  .price { font-size: 1.85rem; font-weight: 800; color: var(--zec-blue); margin: 0.65rem 0; }
+  .price span { font-size: 0.9rem; font-weight: 500; color: var(--text-muted); }
+
+  .feature-list { list-style: none; padding: 0; margin: 1.25rem 0 1.75rem; }
+  .feature-list li { padding: 0.45rem 0; font-size: 0.95rem; border-bottom: 1px solid #f1f5f9; }
+  .feature-list li::before { content: "✓ "; color: var(--zec-green); font-weight: 800; }
+
+  .notice-box {
+    background: #fffbeb;
+    border-left: 4px solid var(--zec-gold);
+    padding: 1rem 1.25rem;
+    border-radius: 8px;
+    margin-top: 2rem;
+    font-size: 0.94rem;
+    color: #78350f;
+  }
+{% endblock %}
+
+{% block content %}
+  <!-- Hero Section -->
+  <header class="hero">
+    <div class="hero-grid">
+      <div>
+        <div class="motto-pill">"Discipling Nations for Christ" — Mitsidi Synod</div>
+        <h1>Official Digital Hymnbook &amp; Choir Audio Platform</h1>
+        <p>
+          Access all <strong>122 hymns</strong> and choruses (<em>Makorasi Olemekeza</em> &amp; <em>Makorasi Opembedza</em>)
+          100% offline on Android. Download the app on Google Play and activate your Choir &amp; Community Pass online here.
+        </p>
+        <div class="hero-actions">
+          <a href="https://play.google.com/store/apps/details?id=com.zec.nyimbo_za_kuunika" target="_blank" rel="noopener noreferrer" class="btn btn-gold">Download on Google Play</a>
+          <a href="{% url 'web_subscribe' %}" class="btn btn-outline-light">Subscribe Online</a>
+        </div>
+      </div>
+
+      <!-- App Screenshot -->
+      <div>
+        <div class="phone-frame">
+          <img src="{% static 'img/app2.png' %}" alt="Nyimbo za Kuunika Android App">
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Features -->
+  <section id="features">
+    <div class="container">
+      <div class="section-header">
+        <h2>Offline Hymnbook &amp; Worship Features</h2>
+        <p>Designed for personal devotion, choir rehearsal, and Zambezi Evangelical Church services.</p>
+      </div>
+      <div class="grid-3">
+        <div class="card">
+          <h3>122 Hymns + Choruses Offline</h3>
+          <p>Read all 122 hymns along with <em>Makorasi Olemekeza</em> and <em>Makorasi Opembedza</em> anytime without internet or an account.</p>
+        </div>
+        <div class="card">
+          <h3>Instant Search &amp; Favorites</h3>
+          <p>Search by hymn number, title, or lyrics, browse alphabetically, save favorites, and adjust text size.</p>
+        </div>
+        <div class="card">
+          <h3>Light &amp; Dark Modes</h3>
+          <p>Switch easily between bright daylight mode and comfortable Dark Mode for evening fellowships.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- How Recording Works -->
+  <section id="how-recording-works" class="alt-bg">
+    <div class="container">
+      <div class="section-header">
+        <h2>How Community Audio Recording Works</h2>
+        <p>Record and share worship performances with congregations across Malawi ({{ approved_recordings_count|default:"0" }} approved recordings live).</p>
+      </div>
+      <div class="grid-3">
+        <div class="card">
+          <span class="step-badge">Step 1 • Register &amp; Subscribe</span>
+          <h3>Create App Account &amp; Activate Online</h3>
+          <p>Register your username in the Android app, then visit our <a href="{% url 'web_subscribe' %}" style="color: var(--zec-blue); font-weight: 600;">Online Subscription Page</a> to activate your Choir &amp; Community Pass.</p>
+        </div>
+        <div class="card">
+          <span class="step-badge">Step 2 • Record</span>
+          <h3>Sing &amp; Submit Any Hymn</h3>
+          <p>Open any hymn or the <strong>Community</strong> tab in the app, tap record, and capture your solo or choir rendition using your device microphone.</p>
+        </div>
+        <div class="card">
+          <span class="step-badge">Step 3 • Moderation</span>
+          <h3>Review &amp; Congregation Playback</h3>
+          <p>Submitted recordings are reviewed by church moderators for audio clarity and doctrinal accuracy before appearing in the Community feed.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pricing & Online Subscription Info -->
+  <section id="pricing">
+    <div class="container">
+      <div class="section-header">
+        <h2>Membership &amp; Online Subscriptions</h2>
+        <p>Reading hymns is free forever. Choir &amp; Community Pass subscriptions are purchased online on this website.</p>
+      </div>
+
+      <div class="grid-2">
+        <div class="pricing-card">
+          <div>
+            <h3>Offline Hymnbook Reader</h3>
+            <div class="price">Free <span>/ forever</span></div>
+            <ul class="feature-list">
+              <li>All 122 hymns &amp; choruses offline</li>
+              <li>Number, title &amp; lyric search</li>
+              <li>Favorites &amp; Dark Mode</li>
+              <li>No account or subscription required</li>
+            </ul>
+          </div>
+          <a href="https://play.google.com/store/apps/details?id=com.zec.nyimbo_za_kuunika" target="_blank" rel="noopener noreferrer" class="btn btn-blue" style="width:100%;">Download on Google Play</a>
+        </div>
+
+        <div class="pricing-card featured">
+          <span class="popular-tag">Online Activation</span>
+          <div>
+            <h3>Choir &amp; Community Pass</h3>
+            <div class="price">MWK 1,000 <span>/ month</span> &bull; MWK 5,000 <span>/ year</span></div>
+            <ul class="feature-list">
+              <li>Record &amp; upload hymn performances in the app</li>
+              <li>Listen to &amp; like approved choir recordings</li>
+              <li>Pay online via Airtel Money, TNM Mpamba, or Card</li>
+              <li>Syncs automatically to your Android app username</li>
+            </ul>
+          </div>
+          <a href="{% url 'web_subscribe' %}" class="btn btn-gold" style="width:100%;">Subscribe Online Now</a>
+        </div>
+      </div>
+
+      <div class="notice-box">
+        <strong>Important Notice on Subscriptions:</strong> Payments and subscriptions are processed <strong>exclusively online through this website</strong> (<a href="{% url 'web_subscribe' %}" style="color: var(--zec-blue); font-weight: 700;">kuunika.malatrade.com/subscribe/</a>) and are not sold inside the Android app. Once payment is confirmed online, open the Android app (or sign out and back in) to start recording immediately.
+      </div>
+    </div>
+  </section>
+{% endblock %}
