@@ -108,10 +108,12 @@ USE_I18N = True
 USE_TZ = True
 
 
+# Static files configuration
 STATIC_URL = '/static/'
-STATICFILES_DIRS = [
-    BASE_DIR / 'static',
-]
+
+# Directory where collectstatic gathers all static files
 STATIC_ROOT = BASE_DIR / 'staticfiles'
+
+
 
 DEFAULT_AUTO_FIELD = 'django.db.models.BigAutoField'
